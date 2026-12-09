@@ -1,0 +1,23 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClothingStore", "ClothingStore\ClothingStore.csproj", "{8F3B1C52-6A0E-4D57-9B1E-2C7A5D4E9F10}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClothingStore.Server", "ClothingStore.Server\ClothingStore.Server.csproj", "{B7C4D2E1-5A3F-4C68-8D19-3E6F7A8B9C20}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F3B1C52-6A0E-4D57-9B1E-2C7A5D4E9F10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F3B1C52-6A0E-4D57-9B1E-2C7A5D4E9F10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F3B1C52-6A0E-4D57-9B1E-2C7A5D4E9F10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F3B1C52-6A0E-4D57-9B1E-2C7A5D4E9F10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7C4D2E1-5A3F-4C68-8D19-3E6F7A8B9C20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7C4D2E1-5A3F-4C68-8D19-3E6F7A8B9C20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7C4D2E1-5A3F-4C68-8D19-3E6F7A8B9C20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7C4D2E1-5A3F-4C68-8D19-3E6F7A8B9C20}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

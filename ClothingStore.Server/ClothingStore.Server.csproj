@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ClothingStore.Server</RootNamespace>
+    <AssemblyName>UrbanWear.Server</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- the protocol (message types + framing) is shared with the Client side -->
+    <Compile Include="..\Shared\Protocol.cs" Link="Protocol.cs" />
+  </ItemGroup>
+</Project>
